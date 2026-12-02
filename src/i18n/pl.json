@@ -3,7 +3,7 @@
     "services": "Usługi",
     "how": "Jak zamówić",
     "prices": "Ceny",
-    "about": "O Transla",
+    "about": "Nasze przewagi",
     "top": "Niskie ceny tłumaczeń. Jasne warunki.",
     "skip": "Przejdź do treści",
     "menu": "Menu",
@@ -40,7 +40,7 @@
   },
   "home": {
     "title1": "Tłumaczenia przysięgłe online.",
-    "title2": "Niskie ceny.",
+    "title2": "Konkurencyjne ceny.",
     "eyebrow": "Więcej możliwości w Twoim budżecie",
     "lead": "Tłumaczenia przysięgłe zamówisz u nas online. Prześlij skan lub zdjęcie dokumentu, a podamy cenę i termin.",
     "servicesTitle": "Dobierz tłumaczenie do swojej sprawy.",
@@ -255,9 +255,9 @@
     "services": "Wybierz tłumaczenie dopasowane do materiału, celu i budżetu.",
     "how": "Nie musisz znać liczby stron rozliczeniowych. Zacznij od pliku i krótkiego opisu potrzeb.",
     "prices": "Niskie ceny to nasz kierunek. Konkretna oferta uwzględnia język, zakres i termin Twojego materiału.",
-    "about": "Transla — teksty, które pomagają zrobić kolejny krok. Zaczynamy od Twojego celu i jasnych ustaleń.",
+    "about": "Zamawiasz online, poznajesz cenę i termin przed decyzją. Zakres tłumaczenia dopasowujemy do Twojej sprawy.",
     "contact": "Prześlij materiał lub opisz projekt. Podaj język, termin i przeznaczenie tłumaczenia.",
-    "aboutTitle": "Twój tekst. Nasz punkt wyjścia."
+    "aboutTitle": "Tłumaczenie dopasowane do Twojej sprawy"
   },
   "form": {
     "eyebrow": "Twoje zapytanie",
