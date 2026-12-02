@@ -36,14 +36,13 @@
     "standardPriceCol": "Preço",
     "standardDocsNote": "Preços indicativos para os pares de línguas mais comuns. Orçamento final após verificação do documento.",
     "docEyebrow": "Tradução certificada",
-    "docLead": "Envie uma digitalização ou fotografia legível do documento. Confirmamos preço e prazo antes de começar.",
-    "variantLabel": "Versão marcante"
+    "docLead": "Envie uma digitalização ou fotografia legível do documento. Confirmamos preço e prazo antes de começar."
   },
   "home": {
     "title1": "Traduções certificadas online.",
     "title2": "Preços acessíveis.",
     "eyebrow": "Mais possibilidades para o seu orçamento",
-    "lead": "Encomende traduções certificadas online. Envie uma digitalização ou fotografia do documento e indicaremos o preço e o prazo. Também traduzimos conteúdos empresariais e sites.",
+    "lead": "Encomende traduções certificadas online. Envie uma digitalização ou fotografia do documento e indicaremos o preço e o prazo.",
     "servicesTitle": "A tradução certa para o seu projeto.",
     "servicesIntro": "O idioma, a finalidade e o orçamento contam. Comece pelo seu material.",
     "processTitle": "Três passos para um orçamento claro.",
@@ -52,11 +51,8 @@
     "priceBeat": "Tem uma proposta mais vantajosa? Envie-nos o orçamento recebido para o mesmo âmbito de tradução e faremos um preço inferior.",
     "ctaTitle": "Quanto custará o seu texto?",
     "ctaText": "Envie o ficheiro e peça um orçamento personalizado.",
-    "artBadge": "O SEU MATERIAL",
-    "artHeading": "Bom texto. Orçamento sensato.",
-    "artCaption": "Primeiro o orçamento. Depois decide.",
     "tagline": "Boas traduções. Preços acessíveis.",
-    "description": "Encomende traduções certificadas online. Envie uma digitalização ou fotografia do documento e indicaremos o preço e o prazo. Também traduzimos conteúdos empresariais e sites.",
+    "description": "Encomende traduções certificadas online. Envie uma digitalização ou fotografia do documento e indicaremos o preço e o prazo.",
     "onlineLabel": "Traduções certificadas online"
   },
   "steps": [

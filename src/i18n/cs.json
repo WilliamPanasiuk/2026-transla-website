@@ -36,14 +36,13 @@
     "standardPriceCol": "Cena",
     "standardDocsNote": "Orientační ceny pro nejčastější jazykové páry. Konečnou nabídku sdělíme po kontrole dokumentu.",
     "docEyebrow": "Ověřený překlad",
-    "docLead": "Zašlete čitelný sken nebo fotografii dokumentu. Před zahájením práce potvrdíme cenu a termín.",
-    "variantLabel": "Výrazná verze"
+    "docLead": "Zašlete čitelný sken nebo fotografii dokumentu. Před zahájením práce potvrdíme cenu a termín."
   },
   "home": {
     "title1": "Soudní překlady online.",
     "title2": "Dostupné ceny.",
     "eyebrow": "Více možností pro váš rozpočet",
-    "lead": "Objednejte si soudní překlady online. Pošlete sken nebo fotografii dokumentu a sdělíme vám cenu a termín. Překládáme také firemní texty a weby.",
+    "lead": "Objednejte si soudní překlady online. Pošlete sken nebo fotografii dokumentu a sdělíme vám cenu a termín.",
     "servicesTitle": "Překlad pro váš konkrétní účel.",
     "servicesIntro": "Záleží na jazyce, využití i rozpočtu. Začněte materiálem k překladu.",
     "processTitle": "Tři kroky k jasné nabídce.",
@@ -52,11 +51,8 @@
     "priceBeat": "Máte výhodnější nabídku? Pošlete nám obdrženou cenovou nabídku na stejný rozsah překladu — nabídneme nižší cenu.",
     "ctaTitle": "Kolik bude stát váš text?",
     "ctaText": "Pošlete soubor a vyžádejte si individuální nabídku.",
-    "artBadge": "VÁŠ MATERIÁL",
-    "artHeading": "Dobrý text. Rozumný rozpočet.",
-    "artCaption": "Nejprve nabídka. Pak rozhodnutí.",
     "tagline": "Dobré překlady. Dostupné ceny.",
-    "description": "Objednejte si soudní překlady online. Pošlete sken nebo fotografii dokumentu a sdělíme vám cenu a termín. Překládáme také firemní texty a weby.",
+    "description": "Objednejte si soudní překlady online. Pošlete sken nebo fotografii dokumentu a sdělíme vám cenu a termín.",
     "onlineLabel": "Soudní překlady online"
   },
   "steps": [

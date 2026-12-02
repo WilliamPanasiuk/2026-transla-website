@@ -36,14 +36,13 @@
     "standardPriceCol": "Price",
     "standardDocsNote": "Indicative prices for the most common language pairs. Final quote after document review.",
     "docEyebrow": "Certified translation",
-    "docLead": "Send a clear scan or photo of the document. We’ll confirm the price and deadline before starting.",
-    "variantLabel": "Bold version"
+    "docLead": "Send a clear scan or photo of the document. We’ll confirm the price and deadline before starting."
   },
   "home": {
     "title1": "Sworn translations online.",
     "title2": "Affordable prices.",
     "eyebrow": "More possibilities within your budget",
-    "lead": "Order sworn translations online. Send a scan or photo of your document and we will quote a price and delivery date. We also translate business content and websites.",
+    "lead": "Order sworn translations online. Send a scan or photo of your document and we will quote a price and delivery date.",
     "servicesTitle": "The right translation for your task.",
     "servicesIntro": "Language, purpose and budget all matter. Start with the material you need translated.",
     "processTitle": "Three steps to a clear quote.",
@@ -52,11 +51,8 @@
     "priceBeat": "Have a better offer? Send us the quote you received for the same translation scope — we will beat its price.",
     "ctaTitle": "What will your text cost?",
     "ctaText": "Send your file and request a tailored quote.",
-    "artBadge": "YOUR MATERIAL",
-    "artHeading": "Good content. Sensible budget.",
-    "artCaption": "A quote first. Your decision next.",
     "tagline": "Good translations. Affordable prices.",
-    "description": "Order sworn translations online. Send a scan or photo of your document and we will quote a price and delivery date. We also translate business content and websites.",
+    "description": "Order sworn translations online. Send a scan or photo of your document and we will quote a price and delivery date.",
     "onlineLabel": "Sworn translations online"
   },
   "steps": [

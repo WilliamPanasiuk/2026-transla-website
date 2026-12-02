@@ -36,14 +36,13 @@
     "standardPriceCol": "Prezzo",
     "standardDocsNote": "Prezzi indicativi per le coppie di lingue più comuni. Preventivo finale dopo la verifica del documento.",
     "docEyebrow": "Traduzione certificata",
-    "docLead": "Invia una scansione o foto leggibile del documento. Confermiamo prezzo e tempi prima di iniziare.",
-    "variantLabel": "Versione decisa"
+    "docLead": "Invia una scansione o foto leggibile del documento. Confermiamo prezzo e tempi prima di iniziare."
   },
   "home": {
     "title1": "Traduzioni giurate online.",
     "title2": "Prezzi accessibili.",
     "eyebrow": "Più possibilità per il tuo budget",
-    "lead": "Ordina le tue traduzioni giurate online. Invia una scansione o una foto del documento: ti comunicheremo prezzo e tempi. Traduciamo anche contenuti aziendali e siti web.",
+    "lead": "Ordina le tue traduzioni giurate online. Invia una scansione o una foto del documento: ti comunicheremo prezzo e tempi.",
     "servicesTitle": "La traduzione giusta per il tuo progetto.",
     "servicesIntro": "Lingua, utilizzo e budget contano. Inizia dal materiale da tradurre.",
     "processTitle": "Tre passi per un preventivo chiaro.",
@@ -52,11 +51,8 @@
     "priceBeat": "Hai un’offerta più conveniente? Inviaci il preventivo ricevuto per lo stesso ambito di traduzione: proporremo un prezzo inferiore.",
     "ctaTitle": "Quanto costerà il tuo testo?",
     "ctaText": "Invia il file e richiedi un preventivo personalizzato.",
-    "artBadge": "IL TUO MATERIALE",
-    "artHeading": "Buon testo. Budget ragionevole.",
-    "artCaption": "Prima il preventivo. Poi decidi tu.",
     "tagline": "Buone traduzioni. Prezzi accessibili.",
-    "description": "Ordina le tue traduzioni giurate online. Invia una scansione o una foto del documento: ti comunicheremo prezzo e tempi. Traduciamo anche contenuti aziendali e siti web.",
+    "description": "Ordina le tue traduzioni giurate online. Invia una scansione o una foto del documento: ti comunicheremo prezzo e tempi.",
     "onlineLabel": "Traduzioni giurate online"
   },
   "steps": [

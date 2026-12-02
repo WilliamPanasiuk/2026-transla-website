@@ -36,14 +36,13 @@
     "standardPriceCol": "Prix",
     "standardDocsNote": "Tarifs indicatifs pour les paires de langues les plus courantes. Devis final après examen du document.",
     "docEyebrow": "Traduction certifiée",
-    "docLead": "Envoyez un scan ou une photo lisible du document. Nous confirmons le prix et le délai avant de commencer.",
-    "variantLabel": "Version marquée"
+    "docLead": "Envoyez un scan ou une photo lisible du document. Nous confirmons le prix et le délai avant de commencer."
   },
   "home": {
     "title1": "Traductions assermentées en ligne.",
     "title2": "Des prix accessibles.",
     "eyebrow": "Plus de possibilités pour votre budget",
-    "lead": "Commandez vos traductions assermentées en ligne. Envoyez un scan ou une photo du document : nous vous indiquerons le prix et le délai. Nous traduisons aussi vos contenus professionnels et sites web.",
+    "lead": "Commandez vos traductions assermentées en ligne. Envoyez un scan ou une photo du document : nous vous indiquerons le prix et le délai.",
     "servicesTitle": "La traduction adaptée à votre projet.",
     "servicesIntro": "La langue, l’usage et le budget comptent. Commencez par votre document.",
     "processTitle": "Trois étapes pour un devis clair.",
@@ -52,11 +51,8 @@
     "priceBeat": "Vous avez une offre plus avantageuse ? Envoyez-nous le devis reçu pour le même périmètre de traduction : nous proposerons un prix inférieur.",
     "ctaTitle": "Quel prix pour votre texte ?",
     "ctaText": "Envoyez votre fichier et demandez un devis personnalisé.",
-    "artBadge": "VOTRE DOCUMENT",
-    "artHeading": "Le bon texte. Le bon budget.",
-    "artCaption": "D’abord le devis. Ensuite votre décision.",
     "tagline": "De bonnes traductions. Des prix accessibles.",
-    "description": "Commandez vos traductions assermentées en ligne. Envoyez un scan ou une photo du document : nous vous indiquerons le prix et le délai. Nous traduisons aussi vos contenus professionnels et sites web.",
+    "description": "Commandez vos traductions assermentées en ligne. Envoyez un scan ou une photo du document : nous vous indiquerons le prix et le délai.",
     "onlineLabel": "Traductions assermentées en ligne"
   },
   "steps": [

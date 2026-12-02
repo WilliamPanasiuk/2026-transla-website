@@ -36,14 +36,13 @@
     "standardPriceCol": "Precio",
     "standardDocsNote": "Precios orientativos para los pares de idiomas más comunes. Presupuesto final tras revisar el documento.",
     "docEyebrow": "Traducción certificada",
-    "docLead": "Envía un escaneo o foto legible del documento. Confirmamos precio y plazo antes de empezar.",
-    "variantLabel": "Versión llamativa"
+    "docLead": "Envía un escaneo o foto legible del documento. Confirmamos precio y plazo antes de empezar."
   },
   "home": {
     "title1": "Traducciones juradas online.",
     "title2": "Precios asequibles.",
     "eyebrow": "Más posibilidades para tu presupuesto",
-    "lead": "Encarga tus traducciones juradas online. Envía un escaneo o una foto del documento y te indicaremos el precio y el plazo. También traducimos contenidos empresariales y sitios web.",
+    "lead": "Encarga tus traducciones juradas online. Envía un escaneo o una foto del documento y te indicaremos el precio y el plazo.",
     "servicesTitle": "La traducción adecuada para tu proyecto.",
     "servicesIntro": "Importan el idioma, la finalidad y el presupuesto. Empieza por tu material.",
     "processTitle": "Tres pasos hacia un presupuesto claro.",
@@ -52,11 +51,8 @@
     "priceBeat": "¿Tienes una oferta mejor? Envíanos el presupuesto recibido para el mismo alcance de traducción y mejoraremos su precio.",
     "ctaTitle": "¿Cuánto costará tu texto?",
     "ctaText": "Envía tu archivo y solicita un presupuesto personalizado.",
-    "artBadge": "TU MATERIAL",
-    "artHeading": "Buen texto. Presupuesto sensato.",
-    "artCaption": "Primero el presupuesto. Después decides.",
     "tagline": "Buenas traducciones. Precios asequibles.",
-    "description": "Encarga tus traducciones juradas online. Envía un escaneo o una foto del documento y te indicaremos el precio y el plazo. También traducimos contenidos empresariales y sitios web.",
+    "description": "Encarga tus traducciones juradas online. Envía un escaneo o una foto del documento y te indicaremos el precio y el plazo.",
     "onlineLabel": "Traducciones juradas online"
   },
   "steps": [

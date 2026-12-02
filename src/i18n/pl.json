@@ -36,14 +36,13 @@
     "standardPriceCol": "Cena",
     "standardDocsNote": "Ceny orientacyjne dla najczęstszych par językowych. Ostateczną wycenę podamy po sprawdzeniu dokumentu.",
     "docEyebrow": "Tłumaczenie poświadczone",
-    "docLead": "Prześlij czytelny skan lub zdjęcie dokumentu. Podamy koszt i termin przed rozpoczęciem pracy.",
-    "variantLabel": "Wyrazista wersja"
+    "docLead": "Prześlij czytelny skan lub zdjęcie dokumentu. Podamy koszt i termin przed rozpoczęciem pracy."
   },
   "home": {
     "title1": "Tłumaczenia przysięgłe online.",
     "title2": "Niskie ceny.",
     "eyebrow": "Więcej możliwości w Twoim budżecie",
-    "lead": "Tłumaczenia przysięgłe zamówisz u nas online. Prześlij skan lub zdjęcie dokumentu, a podamy cenę i termin. Tłumaczymy także treści firmowe i strony internetowe.",
+    "lead": "Tłumaczenia przysięgłe zamówisz u nas online. Prześlij skan lub zdjęcie dokumentu, a podamy cenę i termin.",
     "servicesTitle": "Dobierz tłumaczenie do swojej sprawy.",
     "servicesIntro": "Liczy się język, przeznaczenie i budżet. Zacznij od materiału, który chcesz przetłumaczyć.",
     "processTitle": "Trzy kroki do jasnej wyceny.",
@@ -52,11 +51,8 @@
     "priceBeat": "Masz korzystniejszą ofertę? Prześlij nam otrzymaną wycenę za ten sam zakres tłumaczenia — przebijemy jej cenę.",
     "ctaTitle": "Ile kosztuje Twój tekst?",
     "ctaText": "Prześlij plik i sprawdź indywidualną wycenę.",
-    "artBadge": "TWÓJ MATERIAŁ",
-    "artHeading": "Dobry tekst. Rozsądny budżet.",
-    "artCaption": "Najpierw wycena. Potem decyzja.",
     "tagline": "Tłumaczenia przysięgłe online",
-    "description": "Tłumaczenia przysięgłe zamówisz u nas online. Prześlij skan lub zdjęcie dokumentu, a podamy cenę i termin. Tłumaczymy także treści firmowe i strony internetowe.",
+    "description": "Tłumaczenia przysięgłe zamówisz u nas online. Prześlij skan lub zdjęcie dokumentu, a podamy cenę i termin.",
     "onlineLabel": "Tłumaczenia przysięgłe online"
   },
   "steps": [

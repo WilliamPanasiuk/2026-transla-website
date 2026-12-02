@@ -36,14 +36,13 @@
     "standardPriceCol": "Pris",
     "standardDocsNote": "Riktpriser för de vanligaste språkparen. Slutgiltigt pris efter granskning av dokumentet.",
     "docEyebrow": "Bestyrkt översättning",
-    "docLead": "Skicka en tydlig skanning eller bild av dokumentet. Vi bekräftar pris och tidsplan innan vi börjar.",
-    "variantLabel": "Fet version"
+    "docLead": "Skicka en tydlig skanning eller bild av dokumentet. Vi bekräftar pris och tidsplan innan vi börjar."
   },
   "home": {
     "title1": "Auktoriserade översättningar online.",
     "title2": "Överkomliga priser.",
     "eyebrow": "Fler möjligheter inom din budget",
-    "lead": "Beställ auktoriserade översättningar online. Skicka en skanning eller ett foto av dokumentet så anger vi pris och leveranstid. Vi översätter även företagstexter och webbplatser.",
+    "lead": "Beställ auktoriserade översättningar online. Skicka en skanning eller ett foto av dokumentet så anger vi pris och leveranstid.",
     "servicesTitle": "Rätt översättning för din uppgift.",
     "servicesIntro": "Språk, syfte och budget spelar roll. Börja med ditt material.",
     "processTitle": "Tre steg till en tydlig offert.",
@@ -52,11 +51,8 @@
     "priceBeat": "Har du en bättre offert? Skicka den offert du fått för samma översättningsomfattning — vi erbjuder ett lägre pris.",
     "ctaTitle": "Vad kostar din text?",
     "ctaText": "Skicka filen och be om en anpassad offert.",
-    "artBadge": "DITT MATERIAL",
-    "artHeading": "Bra text. Rimlig budget.",
-    "artCaption": "Först offerten. Sedan ditt beslut.",
     "tagline": "Bra översättningar. Överkomliga priser.",
-    "description": "Beställ auktoriserade översättningar online. Skicka en skanning eller ett foto av dokumentet så anger vi pris och leveranstid. Vi översätter även företagstexter och webbplatser.",
+    "description": "Beställ auktoriserade översättningar online. Skicka en skanning eller ett foto av dokumentet så anger vi pris och leveranstid.",
     "onlineLabel": "Auktoriserade översättningar online"
   },
   "steps": [

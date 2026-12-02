@@ -36,14 +36,13 @@
     "standardPriceCol": "Preis",
     "standardDocsNote": "Richtpreise für die häufigsten Sprachpaare. Endgültiges Angebot nach Prüfung des Dokuments.",
     "docEyebrow": "Beglaubigte Übersetzung",
-    "docLead": "Senden Sie einen gut lesbaren Scan oder ein Foto des Dokuments. Wir nennen Preis und Termin vor Arbeitsbeginn.",
-    "variantLabel": "Kräftige Version"
+    "docLead": "Senden Sie einen gut lesbaren Scan oder ein Foto des Dokuments. Wir nennen Preis und Termin vor Arbeitsbeginn."
   },
   "home": {
     "title1": "Beglaubigte Übersetzungen online.",
     "title2": "Günstige Preise.",
     "eyebrow": "Mehr Möglichkeiten für Ihr Budget",
-    "lead": "Bestellen Sie beglaubigte Übersetzungen online. Senden Sie einen Scan oder ein Foto Ihres Dokuments, und wir nennen Ihnen Preis und Termin. Wir übersetzen auch Geschäftstexte und Websites.",
+    "lead": "Bestellen Sie beglaubigte Übersetzungen online. Senden Sie einen Scan oder ein Foto Ihres Dokuments, und wir nennen Ihnen Preis und Termin.",
     "servicesTitle": "Die passende Übersetzung für Ihr Anliegen.",
     "servicesIntro": "Sprache, Zweck und Budget zählen. Beginnen Sie mit Ihrem Material.",
     "processTitle": "In drei Schritten zum klaren Angebot.",
@@ -52,11 +51,8 @@
     "priceBeat": "Haben Sie ein günstigeres Angebot? Senden Sie uns das erhaltene Angebot für denselben Übersetzungsumfang — wir unterbieten den Preis.",
     "ctaTitle": "Was kostet Ihr Text?",
     "ctaText": "Senden Sie eine Datei und fragen Sie nach einem individuellen Angebot.",
-    "artBadge": "IHRE UNTERLAGEN",
-    "artHeading": "Guter Text. Vernünftiges Budget.",
-    "artCaption": "Erst das Angebot. Dann Ihre Entscheidung.",
     "tagline": "Gute Übersetzungen. Günstige Preise.",
-    "description": "Bestellen Sie beglaubigte Übersetzungen online. Senden Sie einen Scan oder ein Foto Ihres Dokuments, und wir nennen Ihnen Preis und Termin. Wir übersetzen auch Geschäftstexte und Websites.",
+    "description": "Bestellen Sie beglaubigte Übersetzungen online. Senden Sie einen Scan oder ein Foto Ihres Dokuments, und wir nennen Ihnen Preis und Termin.",
     "onlineLabel": "Beglaubigte Übersetzungen online"
   },
   "steps": [

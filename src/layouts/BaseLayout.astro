@@ -100,7 +100,7 @@ const schema = {
 };
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-variant="bold">
   <head>
     <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -128,12 +128,11 @@ const schema = {
       gtag('js', new Date());
       gtag('config', 'G-RQQC56VQVG');
     </script>
-    <script is:inline>try{if(localStorage.getItem('transla-variant')==='bold'){document.documentElement.dataset.variant='bold';}}catch(e){}</script>
     <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />
   </head>
   <body>
     <a class="skip-link" href="#content">{c.ui.skip}</a>
-    <div class="top-bar"><div class="container top-bar-inner"><span>{c.ui.top}</span><div class="top-bar-right"><a href={'mailto:' + site.email}>{site.email}</a><label class="variant-toggle"><input type="checkbox" id="variant-toggle" /><span class="switch" aria-hidden="true"></span><span class="variant-label">{c.ui.variantLabel}</span></label></div></div></div>
+    <div class="top-bar"><div class="container top-bar-inner"><span>{c.ui.top}</span><div class="top-bar-right"><a href={'mailto:' + site.email}>{site.email}</a></div></div></div>
     <header class="site-header"><div class="container header-inner">
       <a class="wordmark" href={homePath} aria-label={'Transla — ' + c.ui.home}>transla<span>.</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">{c.ui.menu} <span aria-hidden="true">☰</span></button>
@@ -162,12 +161,6 @@ const schema = {
       const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
       const menu = document.querySelector<HTMLElement>('#main-menu');
       const languages = document.querySelector<HTMLDetailsElement>('.language-switch');
-      const variantToggle = document.querySelector<HTMLInputElement>('#variant-toggle');
-      if (variantToggle) variantToggle.checked = document.documentElement.dataset.variant === 'bold';
-      variantToggle?.addEventListener('change', () => {
-        if (variantToggle.checked) { document.documentElement.dataset.variant = 'bold'; try { localStorage.setItem('transla-variant', 'bold'); } catch (e) {} }
-        else { delete document.documentElement.dataset.variant; try { localStorage.setItem('transla-variant', 'default'); } catch (e) {} }
-      });
       toggle?.addEventListener('click', () => {
         const open = toggle.getAttribute('aria-expanded') !== 'true';
         toggle.setAttribute('aria-expanded', String(open)); menu?.classList.toggle('is-open', open);

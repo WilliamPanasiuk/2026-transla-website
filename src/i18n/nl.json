@@ -36,14 +36,13 @@
     "standardPriceCol": "Prijs",
     "standardDocsNote": "Indicatieve prijzen voor de meest voorkomende talencombinaties. Definitieve offerte na controle van het document.",
     "docEyebrow": "Beëdigde vertaling",
-    "docLead": "Stuur een leesbare scan of foto van het document. Wij bevestigen prijs en termijn voordat we starten.",
-    "variantLabel": "Vetgedrukte versie"
+    "docLead": "Stuur een leesbare scan of foto van het document. Wij bevestigen prijs en termijn voordat we starten."
   },
   "home": {
     "title1": "Beëdigde vertalingen online.",
     "title2": "Betaalbare prijzen.",
     "eyebrow": "Meer mogelijkheden binnen je budget",
-    "lead": "Bestel beëdigde vertalingen online. Stuur een scan of foto van je document en wij geven je de prijs en levertijd. We vertalen ook zakelijke teksten en websites.",
+    "lead": "Bestel beëdigde vertalingen online. Stuur een scan of foto van je document en wij geven je de prijs en levertijd.",
     "servicesTitle": "De juiste vertaling voor jouw doel.",
     "servicesIntro": "Taal, toepassing en budget tellen mee. Begin met je materiaal.",
     "processTitle": "In drie stappen naar een duidelijke offerte.",
@@ -52,11 +51,8 @@
     "priceBeat": "Heb je een voordeligere offerte? Stuur ons de ontvangen offerte voor dezelfde vertaalopdracht — wij bieden een lagere prijs.",
     "ctaTitle": "Wat kost jouw tekst?",
     "ctaText": "Stuur je bestand en vraag een offerte op maat aan.",
-    "artBadge": "JOUW MATERIAAL",
-    "artHeading": "Goede tekst. Verstandig budget.",
-    "artCaption": "Eerst de offerte. Dan jouw keuze.",
     "tagline": "Goede vertalingen. Betaalbare prijzen.",
-    "description": "Bestel beëdigde vertalingen online. Stuur een scan of foto van je document en wij geven je de prijs en levertijd. We vertalen ook zakelijke teksten en websites.",
+    "description": "Bestel beëdigde vertalingen online. Stuur een scan of foto van je document en wij geven je de prijs en levertijd.",
     "onlineLabel": "Beëdigde vertalingen online"
   },
   "steps": [
