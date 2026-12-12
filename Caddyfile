@@ -1,6 +1,8 @@
 :80 {
     root * /srv
     encode zstd gzip
+    @pages path_regexp page ^.*/$
+    header @pages Cache-Control "no-cache, must-revalidate"
     file_server
     handle_errors {
         rewrite * /404.html
