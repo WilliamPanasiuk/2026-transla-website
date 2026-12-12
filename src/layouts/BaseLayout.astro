@@ -138,7 +138,7 @@ const schema = {
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">{c.ui.menu} <span aria-hidden="true">☰</span></button>
       <nav id="main-menu" aria-label={c.ui.mainNav}>
         {menu.map(item => <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>{item.label}</a>)}
-        {lang === 'pl' && <a href="/poradnik/" aria-current={path.startsWith('/poradnik/') ? 'page' : undefined}>Poradnik</a>}
+        {lang === 'pl' && <a href="/poradnik/" aria-current={path.startsWith('/poradnik/') ? 'page' : undefined}>Poradniki</a>}
         <a href={blogPath} aria-current={path.startsWith(blogPath) ? 'page' : undefined}>{blogLabel}</a>
         <a class="button button-small" href={contactPath + '#formularz'}>{c.ui.quote} <span aria-hidden="true">↗</span></a>
       </nav>
@@ -149,12 +149,12 @@ const schema = {
         </div>
       </details>
     </div></header>
-    {lang === 'pl' && path !== '/' && !noindex && <div class="price-match-banner"><div class="container"><p>{c.home.priceBeat}</p><a href={contactPath + '#formularz'}>Prześlij wycenę ↗</a></div></div>}
+    <div class="price-match-banner"><div class="container"><p>{c.home.priceBeat}</p><a href={contactPath + '#formularz'}>{lang === 'pl' ? 'Prześlij wycenę' : c.ui.quote} ↗</a></div></div>
     <main id="content"><slot /></main>
     <footer class="site-footer">
       <div class="container footer-grid">
         <div><a class="wordmark" href={homePath}>transla<span>.</span></a><p>{c.home.tagline}</p><a class="email-link" href={'mailto:' + site.email}>{site.email}</a></div>
-        <div><h2>{c.ui.explore}</h2>{menu.map(item => <a href={item.href}>{item.label}</a>)}{lang === 'pl' && <a href="/poradnik/">Poradnik</a>}<a href={blogPath}>{blogLabel}</a></div>
+        <div><h2>{c.ui.explore}</h2>{menu.map(item => <a href={item.href}>{item.label}</a>)}{lang === 'pl' && <a href="/poradnik/">Poradniki</a>}<a href={blogPath}>{blogLabel}</a></div>
         <div><h2>{c.ui.footerTitle}</h2><p>{c.ui.footerText}</p><a class="text-link" href={contactPath}>{c.ui.contactLink} ↗</a></div>
       </div>
       <div class="container footer-bottom"><span>© {new Date().getFullYear()} Transla</span><span>transla.website</span></div>

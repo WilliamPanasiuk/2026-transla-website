@@ -12,7 +12,7 @@ const related = guides.filter(item => item.slug !== guide.slug && item.category 
 ---
 <BaseLayout title={guide.title} description={guide.description} path={path} lang="pl" localized={false} article={{headline:guide.title,description:guide.description,datePublished:'2026-12-12',section:guide.category}}>
   <section class="page-hero"><div class="container">
-    <nav class="breadcrumbs" aria-label="Ścieżka strony"><a href="/">Transla</a><span aria-hidden="true">/</span><a href="/poradnik/">Poradnik</a><span aria-hidden="true">/</span><span>{guide.category}</span></nav>
+    <nav class="breadcrumbs" aria-label="Ścieżka strony"><a href="/">Transla</a><span aria-hidden="true">/</span><a href="/poradnik/">Poradniki</a><span aria-hidden="true">/</span><span>{guide.category}</span></nav>
     <span class="eyebrow">{guide.category}</span><h1>{guide.title}</h1><p class="lead">{guide.lead}</p>
     <p class="guide-date"><time datetime="2026-12-12">12 grudnia 2026</time> · Transla</p>
   </div></section>
