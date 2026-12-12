@@ -28,6 +28,7 @@ for (const [file, content] of texts) {
   if (!file.endsWith('/404.html')) {
     counts[lang]++;
     pages.set(canonical, { content, lang, file });
+    assert.equal((content.match(/class="price-match-banner"/g) ?? []).length, 1, 'Missing price match banner: ' + file);
     if (lang !== 'pl') assert(!content.includes('Sprawdź cenę') && !content.includes('Wyślij zapytanie'), 'Untranslated Polish UI: ' + file);
   }
   for (const match of content.matchAll(/(?:href|src)="(\/[^"#?]*)(?:[?#][^"]*)?"/g)) {
