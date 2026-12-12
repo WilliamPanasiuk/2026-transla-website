@@ -1,0 +1,21 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { guides } from '@/data/guides';
+---
+<BaseLayout title="Poradnik tłumaczeń dokumentów" description="Praktyczne poradniki o dokumentach samochodowych, aktach urodzenia, dyplomach, apostille i tłumaczeniach potrzebnych w urzędach." path="/poradnik/" lang="pl" localized={false}>
+  <section class="page-hero"><div class="container">
+    <nav class="breadcrumbs" aria-label="Ścieżka strony"><a href="/">Transla</a><span aria-hidden="true">/</span><span>Poradnik</span></nav>
+    <span class="eyebrow">Praktyczne wskazówki</span><h1>Poradnik</h1>
+    <p class="lead">Jak przygotować dokumenty do urzędu, uczelni lub pracy za granicą? Sprawdź wymagania, zanim zamówisz tłumaczenie.</p>
+  </div></section>
+  <section class="container section"><div class="guide-grid">
+    {guides.map(guide => <article class="guide-card"><span class="eyebrow">{guide.category}</span><h2><a href={`/poradnik/${guide.slug}/`}>{guide.title}</a></h2><p>{guide.lead}</p><a class="text-link" href={`/poradnik/${guide.slug}/`}>Przeczytaj poradnik →</a></article>)}
+  </div></section>
+</BaseLayout>
+<style>
+  .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .guide-card{display:flex;flex-direction:column;min-width:0;padding:28px;border:1px solid var(--line);border-radius:16px;background:var(--pale)}
+  .guide-card h2{margin:12px 0;font-size:1.45rem;line-height:1.25}.guide-card h2 a:hover{color:var(--brand)}
+  .guide-card p{margin:0 0 24px;line-height:1.7}.guide-card .text-link{margin-top:auto}
+  @media(max-width:700px){.guide-grid{grid-template-columns:1fr}}
+</style>

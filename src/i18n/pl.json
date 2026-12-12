@@ -148,20 +148,12 @@
         "Dokumenty standardowe tłumaczymy ekspresowo, nawet tego samego dnia."
       ],
       [
-        "PDF na e-mail — 0 zł",
+        "PDF na e-mail",
         "Gotowe tłumaczenie w wersji elektronicznej."
       ],
       [
-        "Paczkomat InPost — +15 zł",
-        "Najszybsza dostawa wersji papierowej."
-      ],
-      [
-        "Kurier — +19,90 zł",
-        "Dostawa papierowej wersji pod wskazany adres."
-      ],
-      [
-        "List polecony — +17 zł",
-        "Tradycyjna wysyłka pocztą."
+        "Wersja papierowa",
+        "Paczkomat InPost, kurier lub list polecony. Sposób i koszt dostawy potwierdzimy przy wycenie."
       ]
     ]
   },

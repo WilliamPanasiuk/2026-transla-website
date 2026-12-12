@@ -148,20 +148,12 @@
         "Documents standard traduits en express, même le jour même."
       ],
       [
-        "PDF par e-mail — 0 zł",
+        "PDF par e-mail",
         "La traduction terminée en version électronique."
       ],
       [
-        "Casier InPost — +15 zł",
-        "La livraison la plus rapide de la version papier."
-      ],
-      [
-        "Coursier — +19,90 zł",
-        "Version papier livrée à votre adresse."
-      ],
-      [
-        "Lettre recommandée — +17 zł",
-        "Envoi postal traditionnel."
+        "Livraison de la version papier",
+        "Casier InPost, coursier ou lettre recommandée. Nous confirmerons le mode et le coût de livraison dans le devis."
       ]
     ]
   },

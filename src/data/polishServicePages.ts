@@ -85,4 +85,38 @@ export const polishServicePages: PolishServicePage[] = [{
     ['Jak przesłać dokumenty do wyceny?', 'W pierwszym zgłoszeniu wystarczy typ dokumentu, język, liczba stron i oczekiwany termin. Uzgodnimy sposób przekazania plików zawierających dane medyczne.'],
     ['Ile trwa tłumaczenie wypisu albo wyników badań?', 'Termin potwierdzamy wraz z wyceną. Jeśli masz umówioną konsultację lub termin złożenia dokumentów, napisz nam, kiedy potrzebujesz przekładu.'],
   ],
+}, {
+  parent: 'vehicle-documents',
+  path: '/dokumenty-standardowe/umowa-kupna-sprzedazy-samochodu/',
+  title: 'Tłumaczenie umowy kupna samochodu z zagranicy',
+  heading: 'Tłumaczenie umowy kupna samochodu',
+  eyebrow: 'Dokumenty samochodowe',
+  description: 'Prześlij zagraniczną umowę kupna samochodu do wyceny tłumaczenia na polski. Sprawdzimy język, pieczęcie i komplet dokumentów.',
+  lead: 'Przy rejestracji auta sprowadzonego z zagranicy urząd może potrzebować tłumaczenia umowy potwierdzającej zakup. Prześlij dokument, a ustalimy zakres i termin.',
+  sections: [
+    { title: 'Umowa, faktura i ciąg własności', text: 'Dołącz wszystkie strony umowy, aneksy, pieczęcie i podpisy. Jeśli auto kupowano przez pośrednika lub kilku właścicieli, warto pokazać cały komplet dokumentów potwierdzających własność.' },
+    { title: 'Sprawdź wymogi urzędu przed zamówieniem', text: 'Wydział komunikacji oceni, które dokumenty z Twojej sprawy trzeba przetłumaczyć. Unijny dowód rejestracyjny ma odrębne zasady, więc nie zakładaj, że tłumaczenia wymaga każdy dokument w zestawie.' },
+  ],
+  faq: [
+    ['Czy zagraniczna umowa kupna auta wymaga tłumaczenia przysięgłego?', 'Co do zasady dokumenty w języku obcym składane przy rejestracji pojazdu wymagają tłumaczenia na polski. Przed zamówieniem potwierdź dokładny zakres w swoim wydziale komunikacji.'],
+    ['Czy wystarczy zdjęcie umowy?', 'Czytelne zdjęcia wszystkich stron wystarczą do wyceny. Ustal z urzędem, czy wymaga okazania oryginału przy składaniu wniosku.'],
+    ['Czy mogę przesłać fakturę i dowód rejestracyjny razem?', 'Tak. Wyceniamy komplet dokumentów, aby łatwiej ustalić potrzebny zakres tłumaczenia.'],
+  ],
+}, {
+  parent: 'diploma',
+  path: '/dokumenty-standardowe/suplement-do-dyplomu/',
+  title: 'Tłumaczenie suplementu do dyplomu online',
+  heading: 'Tłumaczenie suplementu do dyplomu',
+  eyebrow: 'Dokumenty o wykształceniu',
+  description: 'Tłumaczenie suplementu do dyplomu i wykazu ocen. Prześlij komplet stron i wymagania uczelni lub pracodawcy, aby otrzymać wycenę.',
+  lead: 'Suplement opisuje program studiów, oceny i uzyskane kwalifikacje. Prześlij wszystkie strony i napisz, komu przedstawisz dokument.',
+  sections: [
+    { title: 'Najpierw sprawdź wersję wydaną przez uczelnię', text: 'Wiele uczelni wydaje suplement również po angielsku. Odbiorca może przyjąć taki dokument bez dodatkowego tłumaczenia. Zapytaj go o wymagany język i formę.' },
+    { title: 'Zakres zależy od celu', text: 'Uczelnia, pracodawca i podmiot prowadzący nostryfikację mogą oczekiwać różnych dokumentów. W sprawie nostryfikacji tłumaczenie przysięgłe nie jest wymagane automatycznie; może zostać zażądane w szczególnie uzasadnionych przypadkach.' },
+  ],
+  faq: [
+    ['Czy suplement trzeba tłumaczyć przysięgle?', 'Nie zawsze. Przed zamówieniem sprawdź wymagania instytucji, do której składasz dokumenty.'],
+    ['Czy mogę przesłać tylko wybrane strony?', 'Do wyceny prześlij cały suplement. Zakres przekładu ustalimy według wymagań odbiorcy.'],
+    ['Czy tłumaczenie suplementu wystarczy do uznania dyplomu?', 'Nie. Uznanie wykształcenia jest osobną procedurą; dokumenty i wymogi określa właściwa instytucja.'],
+  ],
 }];
