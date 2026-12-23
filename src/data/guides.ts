@@ -25,7 +25,7 @@ export const guides: Guide[] = [
       { label: 'Gov.pl — zarejestruj pojazd', url: 'https://www.gov.pl/web/gov/zarejestruj-pojazd' },
       { label: 'Rozporządzenie o rejestracji pojazdów, § 5', url: 'https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.html' },
     ],
-    services: [{ label: 'Tłumaczenie dokumentów samochodowych', url: '/dokumenty-standardowe/dokumenty-samochodowe/' }, { label: 'Tłumaczenie umowy kupna auta', url: '/dokumenty-standardowe/umowa-kupna-sprzedazy-samochodu/' }],
+    services: [{ label: 'Tłumaczenie dowodu rejestracyjnego – skany i przykładowa wycena', url: '/dokumenty-standardowe/dowod-rejestracyjny/' }, { label: 'Tłumaczenie dokumentów samochodowych', url: '/dokumenty-standardowe/dokumenty-samochodowe/' }, { label: 'Tłumaczenie umowy kupna auta', url: '/dokumenty-standardowe/umowa-kupna-sprzedazy-samochodu/' }],
   },
   {
     slug: 'przerejestrowanie-samochodu-kupionego-w-polsce',

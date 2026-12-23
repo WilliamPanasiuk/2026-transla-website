@@ -1,6 +1,6 @@
 import type { PageId, contentPage } from '@/i18n';
 
-type PolishServicePage = ReturnType<typeof contentPage> & { parent: PageId };
+type PolishServicePage = ReturnType<typeof contentPage> & { parent: PageId; guide?: { url: string; label: string } };
 
 export const polishServicePages: PolishServicePage[] = [{
   parent: 'business',
@@ -31,14 +31,31 @@ export const polishServicePages: PolishServicePage[] = [{
 }, {
   parent: 'vehicle-documents',
   path: '/dokumenty-standardowe/dowod-rejestracyjny/',
+  guide: { url: '/poradnik/rejestracja-samochodu-sprowadzonego-z-zagranicy/', label: 'Rejestracja auta z zagranicy – jakie dokumenty przygotować i kiedy je tłumaczyć?' },
   title: 'Tłumaczenie dowodu rejestracyjnego online',
   heading: 'Tłumaczenie przysięgłe dowodu rejestracyjnego',
   eyebrow: 'Dokumenty samochodowe',
   description: 'Zamów online tłumaczenie dowodu rejestracyjnego. Prześlij skan niemieckiego briefu, francuskiej carte grise lub dowodu z innego kraju.',
   lead: 'Prześlij czytelne zdjęcia lub skany dowodu rejestracyjnego. Podamy cenę i termin przed zamówieniem.',
   sections: [
-    { title: 'Niemiecki brief i francuska carte grise', text: 'Prześlij obie strony dokumentu i wszystkie części, które masz. W przypadku niemieckiego dowodu pokaż część I i część II, jeśli masz oba dokumenty. Przy francuskiej carte grise dołącz strony z adnotacjami.' },
-    { title: 'Wycena całego kompletu', text: 'Jeśli potrzebujesz też przekładu umowy kupna albo faktury za auto, dołącz ją do zgłoszenia. Podaj kraj wydania dokumentów i termin, w którym chcesz je złożyć.' },
+    {
+      title: 'Jak przygotować skany do wyceny?',
+      text: 'Zrób zdjęcia przy równym świetle. Przed wysłaniem sprawdź, czy widać wszystkie wpisy.',
+      items: [
+        'Pokaż obie strony dowodu, razem z krawędziami dokumentu.',
+        'Jeśli masz niemiecki brief w dwóch częściach, dołącz Teil I i Teil II.',
+        'Przy francuskiej carte grise pokaż także adnotacje i pieczęcie.',
+        'Podaj kraj wydania, język przekładu i termin wizyty w urzędzie.',
+      ],
+    },
+    {
+      title: 'Ile kosztuje tłumaczenie dowodu i umowy?',
+      text: 'Ceny tłumaczeń dokumentów samochodowych zaczynają się od 59 zł za dokument. Jeśli dowód i umowa kupna auta kwalifikują się do stawki podstawowej, przykładowy koszt wynosi 2 × 59 zł = 118 zł. Język, liczba stron i dodatkowe wpisy mogą zmienić cenę. Po sprawdzeniu skanów podamy koszt i termin przed zamówieniem.',
+    },
+    {
+      title: 'Które dokumenty przesłać?',
+      text: 'Jeśli urząd prosi tylko o przekład adnotacji, zaznacz to w zapytaniu. Jeśli chcesz też wycenić umowę lub fakturę, dołącz ją do tej samej wiadomości.',
+    },
   ],
   faq: [
     ['Ile kosztuje tłumaczenie dowodu rejestracyjnego?', 'Cena zależy od języka, liczby dokumentów i adnotacji. Podamy ją po sprawdzeniu skanów.'],
