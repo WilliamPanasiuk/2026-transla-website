@@ -1,0 +1,26 @@
+---
+import { site } from '@/data/site';
+import type { Locale } from '@/i18n';
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const onlineOnly = {
+  pl: 'Obsługa wyłącznie online. Nie przyjmujemy klientów pod tym adresem.',
+  en: 'Online service only. No walk-in service at this address.',
+  cs: 'Služby pouze online. Na této adrese klienty nepřijímáme.',
+  de: 'Nur online. Kein Kundenempfang an dieser Adresse.',
+  es: 'Atención solo en línea. No atendemos al público en esta dirección.',
+  fr: 'Service en ligne uniquement. Aucun accueil à cette adresse.',
+  it: 'Servizio solo online. Non riceviamo clienti a questo indirizzo.',
+  nl: 'Alleen online. Wij ontvangen geen klanten op dit adres.',
+  pt: 'Atendimento apenas online. Não recebemos clientes neste endereço.',
+  ru: 'Работаем только онлайн. По этому адресу клиентов не принимаем.',
+  sv: 'Endast online. Vi tar inte emot kunder på den här adressen.',
+  uk: 'Працюємо лише онлайн. За цією адресою клієнтів не приймаємо.',
+};
+---
+<div class="company-details">
+  <a href={'tel:' + site.phone}>{site.phoneDisplay}</a>
+  <p>{site.legalName}<br />NIP {site.taxID}<br />
+    {site.address.streetAddress}, {site.address.postalCode} {site.address.addressLocality}</p>
+  <p>{onlineOnly[lang]}</p>
+</div>
